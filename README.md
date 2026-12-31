@@ -73,4 +73,28 @@ Los prefijos `c` (categoría) y `p` (problema) evitan errores de importación en
 
 Los cuatro primeros ejercicios ya están en [problems/](problems/). Cuando llegues a uno que falte, pide a Codex `$preparar-leetcode 125 Valid Palindrome` o sustituye el ejemplo por el número o enunciado que te toque. La [skill de ejercicios](.agents/skills/preparar-leetcode/SKILL.md) prepara el enunciado y los tests sin darte la solución. También puedes copiar la [plantilla](templates/problem/) a mano.
 
+## 4. Cómo aprender de verdad y en tiempo record
+
+Ser bueno con problemas tipo LeetCode no es una cuestión de ser el más inteligente y ser capaz de visualizar en tu cerebro todas las soluciones posibles. Para nada.
+
+Igual que para resolver problemas matemáticos, el camino pasa por, primero estudiar teoría, que no es más que entender y memorizar las soluciones que otros han dado antes a esos problemas. No intentes descubrir cosas nuevas por ti mismo.
+
+Tienes que:
+
+1. Saber identificar el tipo de problema que tienes delante. La mayoría de los problemas caen en un puñado de categorías y si sabes identificar de cuál se trata, ya tienes medio problema resuelto.
+2. Aprender, para cada una de estas categorías de problema, a implementar de manera completamente automática y sin pensar la estructura de datos o algoritmo que resuleve este problema.
+
+Llegar a esos dos pasos sólo se puede conseguir enfrentándote a problemas que no sabes resolver, y eso es duro. Pero hay una fórmula: inténtalos primero y cuando no te salgan, busca una solución junto con su explicación después.
+
+Cada sesión consiste en:
+
+1. Deja todo perfectamente preparado para empezar el ejercicio que te toque.
+1. Pon un timer e intenta durante 20min. resolverlo sin ayuda de ningún tipo, ni IA, ni copilot, ni Google.
+   - Si no tienes ni idea de por dónde seguir, usa ese tiempo para hacer en un papel o donde sea un esquema de cómo crees que se tiene que resolver, aunque no lo implementes.
+1. Una vez que termine el timer, si no consigues resolverlo pregúntalel a la IA cómo se hace, entiende bien el por qué e impleméntalo manualmente siguiendo las instrucciones que te ha dado. Ejecútalo y entiende bien qué hace en cada paso. Usa el debugger o incluso prints si lo ves necesario.
+1. Si por el contrario, sí que sabías resolverlo pero no te ha dado tiempo en 20min., termina de implementarlo por tu cuenta.
+1. Dile a la IA que evalúe tu solución y te diga si es l amejor manera de hacerlo, o al menos la solución más estándar. Nuevamente, entiende el por qué de todas las correcciones que te haga.
+   - Muchas veces, te hablará de algún algoritmo o estructura de datos que necesitas para resolver el problema.
+1. Finalmente, haz las anotaciones pertinentes en el notes.md del ejercicio. Anótate en tu calendario o dile a tu IA favorita que te lo anote, que 2, 7 y 21 días tienes que volver a resolver el mismo ejercicio.
+
 Happy coding 😉
