@@ -10,9 +10,9 @@ Para preparar un ejercicio nuevo desde este laboratorio, pide `$preparar-leetcod
 
 ## 1 · Diccionarios y conjuntos
 
-| Ejercicio                                                                                                                                               | Nivel  | ✓   | Min | Ayuda | +2  | +7  | +21 |
+| Ejercicio                                                                                                                                               | Nivel  |  ✓  | Min | Ayuda | +2  | +7  | +21 |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | --- | --- | ----- | --- | --- | --- |
-| [1 · Two Sum](https://leetcode.com/problems/two-sum/) · [local](problems/c01_hashmaps_sets/p0001_two_sum/problem.md)                                    | Easy   |     |     |       |     |     |     |
+| [1 · Two Sum](https://leetcode.com/problems/two-sum/) · [local](problems/c01_hashmaps_sets/p0001_two_sum/problem.md)                                    | Easy   |  ✓  | 10  | nope  |     |     |     |
 | [217 · Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) · [local](problems/c01_hashmaps_sets/p0217_contains_duplicate/problem.md) | Easy   |     |     |       |     |     |     |
 | [242 · Valid Anagram](https://leetcode.com/problems/valid-anagram/) · [local](problems/c01_hashmaps_sets/p0242_valid_anagram/problem.md)                | Easy   |     |     |       |     |     |     |
 | [49 · Group Anagrams](https://leetcode.com/problems/group-anagrams/) · [local](problems/c01_hashmaps_sets/p0049_group_anagrams/problem.md)              | Medium |     |     |       |     |     |     |
