@@ -3,8 +3,9 @@ class Solution:
         seen: dict[int, int] = {}
 
         for i, num in enumerate(nums):
-            if target - num in seen:
-                return [i, seen[target - num]]
+            compliment = target - num
+            if compliment in seen:
+                return [seen[compliment], i]
 
             seen[num] = i
 
