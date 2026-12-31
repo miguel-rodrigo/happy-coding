@@ -1,0 +1,4 @@
+interface:
+  display_name: "Preparar LeetCode"
+  short_description: "Prepara el enunciado y los tests sin dar la solución"
+  default_prompt: "Usa $preparar-leetcode para preparar el siguiente problema del roadmap sin pistas."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generar roadmap de LeetCode"
+  short_description: "Adapta los ejercicios y los repasos a tu tiempo de estudio"
+  default_prompt: "Usa $generar-roadmap-leetcode para crear un plan de estudio según mi disponibilidad."
